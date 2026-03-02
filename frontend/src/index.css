@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Pipeline node – shared form/field styles */
+.node-field-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 4px;
+}
+
+.node-field-input,
+.node-field-select {
+  width: 90%;
+  padding: 7px 9px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 12px;
+  color: #111827;
+  background-color: #f9fafb;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.node-field-input:focus,
+.node-field-select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 1px rgba(79, 70, 229, 0.35);
+  background-color: #ffffff;
+}
+
+.node-field-textarea {
+  width: 90%;
+  min-height: 56px;
+  resize: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #111827;
+  background-color: #f9fafb;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.node-field-textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 1px rgba(79, 70, 229, 0.35);
+  background-color: #ffffff;
+ 
+}
+
+.node-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.node-form-group--tight {
+  gap: 6px;
+}
+
+.node-variables-wrap {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #6b7280;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.node-variable-chip {
+  padding: 2px 6px;
+  border-radius: 999px;
+  background-color: #eef2ff;
+  color: #4f46e5;
+  font-weight: 500;
+}
+
+/* BaseNode card parts */
+.base-node-title {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.base-node-badge {
+  font-size: 10px;
+  font-weight: 500;
+  color: #4b5563;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #eef2ff;
+}
+
+.base-node-content {
+  margin-top: 6px;
+  margin: 0 10px;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  padding: 10px 12px;
+  border: 1px solid #f3f4f6;
+
+  /* 🔥 important fixes */
+  width: calc(100% - 20px);
+  box-sizing: border-box;
+  overflow: hidden;
+}
